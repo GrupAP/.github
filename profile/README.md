@@ -81,5 +81,3 @@ que convierte retos de 48 horas en productos funcionales.
 ## 📡 Contacto
 
 [Instagram](https://www.instagram.com/grupap.ec/) · [GitHub](https://github.com/GrupAP)
-
-<div align="center"><sub>Hecho en ESPOL · Guayaquil 🇪🇨</sub></div>
