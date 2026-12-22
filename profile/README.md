@@ -7,6 +7,8 @@
 Equipo de estudiantes de Ingeniería en Ciencias de la Computación de **ESPOL** (Guayaquil, Ecuador)
 que convierte retos de 48 horas en productos funcionales.
 
+🌐 **[grupap.ec](https://grupap.ec)**
+
 <img src="assets/equipo.webp" alt="El equipo GrupAP" width="640" />
 
 `7 misiones` · `3 primeros lugares` · `7 podios`
@@ -80,4 +82,4 @@ que convierte retos de 48 horas en productos funcionales.
 
 ## 📡 Contacto
 
-[Instagram](https://www.instagram.com/grupap.ec/) · [GitHub](https://github.com/GrupAP)
+[Web](https://grupap.ec) · [Instagram](https://www.instagram.com/grupap.ec/) · [GitHub](https://github.com/GrupAP)
